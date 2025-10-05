@@ -158,6 +158,9 @@ body {
 .landing-form-login {
   position: relative;
   width: 490px;
+  left: 30px;
+  opacity: 1;
+  visibility: visible;
 }
 
 .lined-text {
@@ -251,6 +254,15 @@ body {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
+  left: 100%;
+  opacity: 0;
+  visibility: hidden;
+}
+
+#login:not(:checked) ~ .form.landing-form-register {
+  left: 100px;
+  opacity: 1;
+  visibility: visible;
 }
 
 .landing-form-register-btn {
@@ -264,26 +276,6 @@ body {
 .landing-form-register-description {
   font-size: 1.4rem;
   margin-top: 20px;
-}
-
-@media (min-width: 1365px) {
-  .landing-form-login {
-    left: 30px;
-    opacity: 1;
-    visibility: visible;
-  }
-
-  .landing-form-register {
-    left: 100%;
-    opacity: 0;
-    visibility: hidden;
-  }
-
-  #login:not(:checked) ~ .form.landing-form-register {
-    left: 100px;
-    opacity: 1;
-    visibility: visible;
-  }
 }
 
 @media screen and (max-width: 1499.98px) {
