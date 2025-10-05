@@ -1,0 +1,133 @@
+.form {
+  border-radius: 10px;
+  background-color: var(--primary-color);
+  padding: 64px;
+  transition: all .8s ease;
+}
+
+.form * {
+  font-family: var(--primary-font);
+}
+
+.heading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-color);
+  text-align: center;
+  margin-bottom: 65px;
+}
+
+.input-group {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.input {
+  display: block;
+  width: 100%;
+  border-radius: 10px;
+  font-size: 1.4rem;
+  padding: 15px 18px;
+  outline: none;
+  border: 1px solid #adafca;
+  font-weight: 700;
+}
+
+.label {
+  position: absolute;
+  top: 50%;
+  translate: 0 -50%;
+  left: 18px;
+  color: #adafca;
+  font-weight: 600;
+  padding: 2px;
+  display: block;
+  background-color: var(--primary-color);
+  transform-origin: top left;
+  transition: all 0.3s ease;
+}
+
+.input:focus {
+  border-color: #615dfa;
+}
+
+.input:focus + .label {
+  top: -1px;
+  transform: scale(0.7);
+}
+
+.input:valid + label {
+  top: -1px;
+  transform: scale(0.7);
+}
+
+.aside {
+  margin: 20px 0 30px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.aside .remember {
+  display: flex;
+  align-items: center;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-color);
+  cursor: pointer;
+}
+
+.aside .remember .icon {
+  border: 1px solid #ccc;
+  width: 22px;
+  height: 22px;
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 15px;
+}
+
+.aside .remember .icon i {
+  font-size: 25px;
+  color: var(--sub-color);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .3s ease;
+}
+
+.remember-input:checked ~ .icon > i {
+  opacity: 1;
+  visibility: visible;
+}
+
+.forgot-password {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #adafca;
+  cursor: pointer;
+}
+
+.forgot-password:hover {
+  color: var(--sub-color);
+}
+
+.btn {
+  width: 100%;
+  padding: 15px 0;
+  border: none;
+  outline: none;
+  border-radius: 8px;
+  color: var(--primary-color);
+  font-weight: 700;
+  font-size: 1.4rem;
+  background-color: #615dfa;
+  box-shadow: 4px 7px 12px 0 rgba(97, 93, 250, 0.2);
+  transition: background-color .3s ease;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #5753e4;
+}
+
