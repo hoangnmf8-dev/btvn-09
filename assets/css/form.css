@@ -22,6 +22,10 @@
   margin-bottom: 30px;
 }
 
+.input-group label{
+  cursor: text;
+}
+
 .input {
   display: block;
   width: 100%;
@@ -56,7 +60,7 @@
   transform: scale(0.7);
 }
 
-.input:valid + label {
+.input:valid + .label {
   top: -1px;
   transform: scale(0.7);
 }

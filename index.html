@@ -16,7 +16,8 @@
     <div class="landing-page">
       <div class="container">
         <div class="row">
-          <div class="col l-6 s-12">
+          <input type="checkbox" id="login" hidden />
+          <div class="col l-6 s-12 info-wrapper">
             <div class="landing-info">
               <div class="landing-info-logo">
                 <svg class="logo" viewBox="0 0 28 38">
@@ -36,13 +37,12 @@
               </p>
               <div class="landing-info-controls">
                 <label for="login" class="login">Login</label>
-                <label for="login" class="register active">Register</label>
+                <label for="login" class="register">Register</label>
               </div>
             </div>
           </div>
           
           <div class="col l-6 s-12 form-wrapper">
-            <input type="checkbox" id="login" hidden/>
             <form class="form landing-form-login">
               <div class="landing-form-login-logo">
                 <img src="./assets/img/rocket.webp" alt="Rocket" />
@@ -108,7 +108,9 @@
                 <img src="./assets/img/rocket.webp" alt="Rocket" />
               </div>
 
-              <h2 class="heading landing-form-login-title">Create your Account!</h2>
+              <h2 class="heading landing-form-login-title">
+                Create your Account!
+              </h2>
 
               <div class="input-group">
                 <input
@@ -143,7 +145,7 @@
                 <label for="password-register" class="label">Password</label>
               </div>
 
-               <div class="input-group">
+              <div class="input-group">
                 <input
                   type="password"
                   id="repeat-password-register"
@@ -151,7 +153,9 @@
                   class="input"
                   required
                 />
-                <label for="repeat-password-register" class="label">Repeat Password</label>
+                <label for="repeat-password-register" class="label"
+                  >Repeat Password</label
+                >
               </div>
 
               <div class="aside landing-form-register-aside">
@@ -168,7 +172,19 @@
                 Register Now!
               </button>
 
-              <p class="landing-form-register-description">You'll receive a confirmation email in your inbox with a link to activate your account. If you have any problems,<a style="color: var(--sub-color); text-decoration: none; font-weight: 700;" href="#"> contact us</a>!</p>
+              <p class="landing-form-register-description">
+                You'll receive a confirmation email in your inbox with a link to
+                activate your account. If you have any problems,<a
+                  style="
+                    color: var(--sub-color);
+                    text-decoration: none;
+                    font-weight: 700;
+                  "
+                  href="#"
+                >
+                  contact us</a
+                >!
+              </p>
             </form>
           </div>
         </div>
